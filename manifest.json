@@ -1,0 +1,16 @@
+{
+  "name": "TravelNest",
+  "short_name": "TravelNest",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0066cc",
+  "description": "A responsive travel planner with destination exploration, budgeting, mood, and feedback features.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

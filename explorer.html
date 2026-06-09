@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destination Explorer - TravelNest</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/explorer.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0066cc">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+  <header id="main-header">
+    <nav class="navbar">
+      <div class="logo">🌍 TravelNest</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="explorer.html" class="active">Explore</a>
+        <a href="planner.html">Budget Planner</a>
+        <a href="generator.html">Generator</a>
+        <a href="mood.html">Travel Mood</a>
+        <a href="feedback.html">Feedback</a>
+      </div>
+      <div class="hamburger">☰</div>
+    </nav>
+  </header>
+
+  <div class="page-content">
+    <h1>Destination Explorer</h1>
+    <input type="text" id="search-input" placeholder="Search destinations...">
+    <select id="continent-filter">
+      <option value="">All Continents</option>
+      <option value="Asia">Asia</option>
+      <option value="Europe">Europe</option>
+      <option value="Africa">Africa</option>
+      <option value="North America">North America</option>
+      <option value="South America">South America</option>
+      <option value="Oceania">Oceania</option>
+      <option value="Antarctica">Antarctica</option>
+    </select>
+
+    <div id="dest-grid"></div>
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span onclick="closeModal()" style="float:right; font-size:2rem; cursor:pointer;">&times;</span>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+        <button type="submit" id="subscribe-button">Subscribe</button>
+      </form>
+      <p>&copy; 2026 TravelNest.</p>
+    </div>
+  </footer>
+
+  <script src="javascript/main.js"></script>
+  <script src="javascript/explorer.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelNest - Plan Your Adventure</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0066cc">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+  <header id="main-header">
+    <nav class="navbar">
+      <div class="logo">🌍 TravelNest</div>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="explorer.html">Explore</a>
+        <a href="planner.html">Budget Planner</a>
+        <a href="generator.html">Generator</a>
+        <a href="mood.html">Travel Mood</a>
+        <a href="feedback.html">Feedback</a>
+      </div>
+      <div class="hamburger">☰</div>
+    </nav>
+  </header>
+
+  <div class="page-content">
+    <div class="hero reveal">
+      <div>
+        <h1>Discover. Plan.<br>Escape.</h1>
+        <p>Your all-in-one travel companion for immersive itineraries and effortless planning.</p>
+        <div class="quote" id="hero-quote"></div>
+        <a href="explorer.html" class="btn">Start Exploring →</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/heroimage.webp" alt="Travel">
+      </div>
+    </div>
+
+    <h2 style="text-align: center; margin: 3rem 0 1.5rem;">Destination of the Day</h2>
+    <div id="daily-destination" class="card" style="max-width: 700px; margin: auto;"></div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <form id="newsletter-form">
+        <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+        <button type="submit" id="subscribe-button">Subscribe</button>
+      </form>
+      <p>&copy; 2026 TravelNest.</p>
+    </div>
+  </footer>
+
+  <script src="javascript/main.js"></script>
+  <script src="javascript/index.js"></script>
+</body>
+</html>
